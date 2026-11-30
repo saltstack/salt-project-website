@@ -234,6 +234,12 @@ title   = 'Salt Project'
   url    = '/community/rss-feeds/'
   weight = 50
 
+[[menus.sidebar]]
+  name   = 'Salt for VCF'
+  parent = 'community'
+  url    = 'https://saltstack.github.io/salt-for-vcf'
+  weight = 60
+
 # Cross-doc navigation links (must be [[params.cross_doc_links]] at top level, not nested
 # under [params.logo], so they are defined outside the [params] block above).
 [[params.cross_doc_links]]
